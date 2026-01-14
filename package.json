@@ -1,0 +1,34 @@
+{
+  "name": "pruebas-automatizadas-e2e",
+  "version": "1.0.0",
+  "description": "Proyecto de pruebas automatizadas E2E con Playwright para el Sistema de Venta de Entradas",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report",
+    "test:allure": "allure generate allure-results --clean && allure open",
+    "install:browsers": "playwright install"
+  },
+  "keywords": [
+    "playwright",
+    "e2e",
+    "testing",
+    "automation",
+    "typescript"
+  ],
+  "author": "QA Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.0.0",
+    "allure-playwright": "^2.10.0",
+    "dotenv": "^16.3.1",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
